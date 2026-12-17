@@ -195,6 +195,20 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .proposal-mission[data-theme="light"] .modal h2 { color: #17304d; }
 .proposal-mission[data-theme="light"] .stage { background: var(--mission-bg); color: #17304d; }
 .proposal-mission[data-theme="light"] .stage h1, .proposal-mission[data-theme="light"] .stage h2, .proposal-mission[data-theme="light"] .stage h3 { color: #17304d; }
+.proposal-mission[data-theme="light"] .live-stage { background: linear-gradient(180deg, #f7fbff 0, #eef3f8 100%); color: #17304d; }
+.proposal-mission[data-theme="light"] .live-stage article { border-color: #cbd8e6 !important; background: #fff !important; color: #17304d !important; box-shadow: 0 12px 30px #17304d18 !important; }
+.proposal-mission[data-theme="light"] .live-stage article h1, .proposal-mission[data-theme="light"] .live-stage article h2, .proposal-mission[data-theme="light"] .live-stage article h3 { color: #17304d !important; text-shadow: none !important; }
+.proposal-mission[data-theme="light"] .live-stage article p, .proposal-mission[data-theme="light"] .live-stage article small { color: #53677f !important; }
+.proposal-mission[data-theme="light"] .live-stage .rank article { border-left-color: #8a5100 !important; }
+.proposal-mission[data-theme="light"] .judge-audit-card, .proposal-mission[data-theme="light"] .observer-card, .proposal-mission[data-theme="light"] .judge-team-card { border-color: #cbd8e6; background: #fff; color: #17304d; }
+.proposal-mission[data-theme="light"] .judge-audit-card.selected, .proposal-mission[data-theme="light"] .judge-team-card.selected { border-color: #087c91; background: #e5f2f8; box-shadow: 0 0 0 3px #087c9126; }
+.proposal-mission[data-theme="light"] .judge-audit-card strong, .proposal-mission[data-theme="light"] .judge-team-card b { color: #17304d; }
+.proposal-mission[data-theme="light"] .judge-audit-card p, .proposal-mission[data-theme="light"] .judge-team-card small, .proposal-mission[data-theme="light"] .observer-card small { color: #53677f; }
+.proposal-mission[data-theme="light"] .pnp-confirm-backdrop { background: #17304d73; }
+.proposal-mission[data-theme="light"] .pnp-confirm-dialog { border-color: #cbd8e6; background: #fff; color: #17304d; box-shadow: 0 24px 70px #17304d33; }
+.proposal-mission[data-theme="light"] .pnp-confirm-dialog h2 { color: #17304d; }
+.proposal-mission[data-theme="light"] .pnp-confirm-dialog p:not(.eyebrow) { color: #53677f; }
+.proposal-mission[data-theme="light"] #toast { border-color: #087c91; background: #17304d; color: #fff; }
 
 @media (max-width: 1120px) {
   .proposal-mission .app-shell { grid-template-columns: 1fr; }

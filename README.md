@@ -62,6 +62,16 @@ pnp-event-system/
 
 The Firebase project configuration is defined in `script.js`. Realtime Database rules must allow the application to read and write the configured event path for the system to operate.
 
+## Alternate layout proposal
+
+The repository includes a non-destructive alternate visual direction called **Mission Control**. It keeps the same routes, data model, scoring behavior, QR access, and Firebase integration while changing the presentation to a dark operations console with a command rail and high-contrast data surfaces.
+
+Preview it on GitHub Pages:
+
+```text
+https://redeem2.github.io/pnp-event-system/?proposal=mission
+```
+
 ## Deployment
 
 ### GitHub Pages

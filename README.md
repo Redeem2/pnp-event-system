@@ -26,10 +26,12 @@ A browser-based event judging and score management system for PNP ITMS events. T
 ## Project structure
 
 ```text
-PNP-Judging-System/
+ pnp-event-system/
 ├── index.html          # Application shell and navigation layout
 ├── script.js           # Application state, Firebase integration, views, scoring, and interactions
 ├── styles.css          # Responsive layout, components, and event branding
+├── ux-enhancements.css  # Accessibility and visual-system refinements
+├── ux-enhancements.js   # Navigation state and control labeling enhancements
 ├── pnp-itms-logo.png   # PNP ITMS application logo
 ├── drumroll.wav        # Event audio asset
 ├── heartbeat.wav       # Event audio asset
@@ -61,6 +63,18 @@ PNP-Judging-System/
 The Firebase project configuration is defined in `script.js`. Realtime Database rules must allow the application to read and write the configured event path for the system to operate.
 
 ## Deployment
+
+### GitHub Pages
+
+The repository includes a GitHub Actions workflow at `.github/workflows/deploy-pages.yml`.
+
+To enable the first deployment, open the repository's **Settings → Pages**, set the source to **GitHub Actions**, and save. Every push to `main` will then publish the static application at:
+
+```text
+https://redeem2.github.io/pnp-event-system/
+```
+
+### Firebase Hosting
 
 Deploy from this project folder:
 

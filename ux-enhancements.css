@@ -90,3 +90,69 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 1120px) {
   .sidebar { padding: 10px 18px; }
 }
+
+/* Alternate proposal: Mission Control. Same markup and behavior, new visual model. */
+.proposal-mission {
+  --mission-ink: #e8eef7;
+  --mission-muted: #9eb0c6;
+  --mission-bg: #0c1728;
+  --mission-panel: #122238;
+  --mission-panel-raised: #172b45;
+  --mission-line: #29415f;
+  --mission-cyan: #58d6e8;
+  --mission-amber: #f1b84b;
+}
+.proposal-mission body { background: var(--mission-bg); color: var(--mission-ink); font-family: Inter, Arial, sans-serif; }
+.proposal-mission .header { min-height: 68px; background: #081221; border-bottom: 1px solid var(--mission-line); box-shadow: none; }
+.proposal-mission .brand b { font-family: Inter, Arial, sans-serif; font-size: 18px; letter-spacing: .02em; }
+.proposal-mission .brand small { color: var(--mission-cyan); font-size: 10px; letter-spacing: .18em; }
+.proposal-mission .brand img { width: 42px; height: 42px; filter: none; }
+.proposal-mission .app-shell { grid-template-columns: 248px minmax(0, 1fr); min-height: calc(100vh - 68px); background: var(--mission-bg); }
+.proposal-mission .sidebar { padding: 28px 14px; background: #0a1525; border-right: 1px solid var(--mission-line); }
+.proposal-mission .sidebar > p { color: var(--mission-muted); font-family: Inter, Arial, sans-serif; font-size: 10px; letter-spacing: .18em; }
+.proposal-mission .sidebar button, .proposal-mission .sidebar a { color: var(--mission-muted); border-color: transparent; border-radius: 8px; font-size: 14px; font-weight: 700; }
+.proposal-mission .sidebar button:hover, .proposal-mission .sidebar a:hover { color: #fff; background: #17304d; border-color: #2c5579; }
+.proposal-mission .sidebar [aria-current="page"] { color: #fff; background: #123b58; border-color: #27718a; }
+.proposal-mission .sidebar [aria-current="page"]::before { background: var(--mission-cyan); }
+.proposal-mission .sidebar-status { border-top-color: var(--mission-line); }
+.proposal-mission .sidebar-status small { color: var(--mission-muted); }
+.proposal-mission .sidebar-status b { color: var(--mission-cyan); }
+.proposal-mission .sidebar-status b::before { background: var(--mission-cyan); box-shadow: 0 0 0 4px #58d6e81a; }
+.proposal-mission .page { max-width: 1600px; padding: 42px clamp(24px, 4vw, 64px); }
+.proposal-mission .eyebrow { color: var(--mission-cyan); font-family: Inter, Arial, sans-serif; font-size: 11px; letter-spacing: .14em; }
+.proposal-mission .top { align-items: center; margin-bottom: 30px; }
+.proposal-mission .top h1 { color: #fff; font-family: Inter, Arial, sans-serif; font-size: clamp(30px, 3vw, 44px); font-weight: 800; letter-spacing: -.04em; }
+.proposal-mission .top p:last-child, .proposal-mission .card p, .proposal-mission .metric span, .proposal-mission .criterion small { color: var(--mission-muted); }
+.proposal-mission .status { border-color: #2a5067; background: #102e3b; color: var(--mission-cyan); }
+.proposal-mission .metrics, .proposal-mission .cards, .proposal-mission .table-grid, .proposal-mission .judge-links { gap: 12px; }
+.proposal-mission .metric, .proposal-mission .panel, .proposal-mission .card, .proposal-mission .link { border-color: var(--mission-line); border-radius: 10px; background: var(--mission-panel); color: var(--mission-ink); box-shadow: none; }
+.proposal-mission .metric:hover, .proposal-mission .panel:hover, .proposal-mission .card:hover, .proposal-mission .link:hover { border-color: #3a658e; background: var(--mission-panel-raised); box-shadow: 0 12px 30px #00000029; }
+.proposal-mission .metric { min-height: 124px; padding: 22px; }
+.proposal-mission .metric::after { border-color: #58d6e81c; }
+.proposal-mission .metric b, .proposal-mission .panel h2, .proposal-mission .card h2, .proposal-mission .rank h2 { color: #fff; font-family: Inter, Arial, sans-serif; letter-spacing: -.02em; }
+.proposal-mission .metric b { font-size: 34px; }
+.proposal-mission .card { min-height: 184px; }
+.proposal-mission .card::before { background: var(--mission-cyan); opacity: 1; }
+.proposal-mission .card b, .proposal-mission .rank small, .proposal-mission .link small { color: var(--mission-amber); }
+.proposal-mission .primary { border-color: var(--mission-cyan); background: var(--mission-cyan); color: #071521; }
+.proposal-mission .primary:hover { background: #8be6f0; }
+.proposal-mission .secondary { border-color: #52708f; background: transparent; color: #d8e6f4; }
+.proposal-mission .secondary:hover { border-color: var(--mission-cyan); background: #17304d; color: #fff; }
+.proposal-mission .danger { border-color: #b65b66; background: transparent; color: #ffb3b8; }
+.proposal-mission .field input, .proposal-mission .field select, .proposal-mission .row input, .proposal-mission .criterion input { border-color: #3b5875; background: #0d1c2f; color: #fff; }
+.proposal-mission .field input:focus, .proposal-mission .field select:focus, .proposal-mission .row input:focus, .proposal-mission .criterion input:focus { border-color: var(--mission-cyan); box-shadow: 0 0 0 3px #58d6e82b; }
+.proposal-mission .score th { background: #1b3654; color: #dff7ff; }
+.proposal-mission .score tbody td { border-color: #28425f; }
+.proposal-mission .score tbody tr:hover td { background: #18314e; }
+.proposal-mission .score tbody td:last-child { color: var(--mission-cyan); }
+.proposal-mission .empty { border-color: #3b5875; background: var(--mission-panel); color: var(--mission-muted); }
+.proposal-mission .modal-bg { background: #020914b8; }
+.proposal-mission .modal { border-color: var(--mission-line); background: var(--mission-panel); color: var(--mission-ink); box-shadow: 0 24px 80px #00000066; }
+.proposal-mission .modal h2 { color: #fff; font-family: Inter, Arial, sans-serif; }
+.proposal-mission .qr { border-color: var(--mission-line); background: #fff; }
+
+@media (max-width: 1120px) {
+  .proposal-mission .app-shell { grid-template-columns: 1fr; }
+  .proposal-mission .sidebar { background: #0a1525; border-bottom-color: var(--mission-line); }
+  .proposal-mission .sidebar button, .proposal-mission .sidebar a { background: transparent; }
+}

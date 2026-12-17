@@ -26,7 +26,7 @@ A browser-based event judging and score management system for PNP ITMS events. T
 ## Project structure
 
 ```text
- pnp-event-system/
+pnp-event-system/
 ├── index.html          # Application shell and navigation layout
 ├── script.js           # Application state, Firebase integration, views, scoring, and interactions
 ├── styles.css          # Responsive layout, components, and event branding

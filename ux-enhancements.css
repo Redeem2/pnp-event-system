@@ -51,3 +51,42 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .primary, .secondary, .danger { min-height: 48px; }
   .card, .panel { padding: 20px; }
 }
+
+/* Refined proposal layer */
+.header { padding-inline: clamp(18px, 3vw, 42px); }
+.brand { gap: 12px; }
+.brand img { filter: drop-shadow(0 2px 6px #00000038); }
+.brand small { letter-spacing: .14em; }
+.sidebar { padding: 28px 14px; }
+.sidebar > p { font-size: 12px; letter-spacing: .12em; }
+.sidebar button, .sidebar a { border-radius: 10px; padding: 12px 13px; font-size: 15px; }
+.sidebar-status b { display: flex; align-items: center; gap: 7px; }
+.sidebar-status b::before { width: 7px; height: 7px; border-radius: 50%; background: #22a35a; content: ""; }
+.page { max-width: 1540px; }
+.top { align-items: center; margin-bottom: 28px; }
+.top h1 { letter-spacing: -.02em; }
+.top p:last-child { max-width: 68ch; margin-top: 7px; }
+.metrics { gap: 12px; }
+.metric { position: relative; min-height: 112px; padding: 20px; overflow: hidden; }
+.metric::after { position: absolute; right: -22px; bottom: -34px; width: 92px; height: 92px; border: 1px solid #c88a1826; border-radius: 50%; content: ""; }
+.metric b { font-size: 32px; }
+.metrics .metric span { color: var(--pnp-text-muted); font-size: 13px; letter-spacing: .01em; }
+.cards { gap: 14px; }
+.panel, .card, .link { border-radius: 16px; }
+.panel h2, .card h2 { letter-spacing: -.01em; }
+.card { min-height: 190px; }
+.card::before { height: 2px; }
+.card p { max-width: 32ch; }
+.card footer, .link footer, .modal footer { gap: 10px; }
+.secondary, .primary, .danger { border-radius: 10px; font-weight: 800; }
+.tabs button { border-radius: 10px; }
+.score th { position: sticky; top: 0; z-index: 1; }
+.score tbody tr:hover td { background: #f6faff; }
+.modal { border-color: var(--pnp-border); border-radius: 18px; box-shadow: 0 24px 80px #071a3540; }
+.modal-bg { background: #071a358c; backdrop-filter: blur(4px); }
+.empty { min-height: 160px; display: grid; place-items: center; padding: 32px; }
+.qr { border: 1px solid var(--pnp-border); }
+
+@media (max-width: 1120px) {
+  .sidebar { padding: 10px 18px; }
+}

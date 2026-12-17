@@ -1,9 +1,7 @@
 /* Accessibility and navigation polish for the operational UI. */
 (function enhanceOperationalUi() {
-  if (new URLSearchParams(location.search).get('proposal') === 'mission') {
-    document.documentElement.classList.add('proposal-mission');
-    document.body.classList.add('proposal-mission');
-  }
+  document.documentElement.classList.add('proposal-mission');
+  document.body.classList.add('proposal-mission');
 
   function syncNavigationState() {
     const query = new URLSearchParams(location.search);

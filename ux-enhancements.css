@@ -165,6 +165,36 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .proposal-mission .tabs .active { border-color: var(--mission-cyan); background: var(--mission-cyan); color: #071521; }
 .proposal-mission .lock { border-color: var(--mission-line); background: var(--mission-panel); color: var(--mission-muted); }
 .proposal-mission #toast { border-color: var(--mission-cyan); background: #081221; color: #fff; }
+.proposal-mission .header { justify-content: space-between; }
+.theme-toggle { display: inline-grid; width: 42px; height: 42px; place-items: center; flex: 0 0 auto; border: 1px solid #52708f; border-radius: 10px; background: transparent; color: #d8e6f4; cursor: pointer; }
+.theme-toggle:hover { border-color: var(--mission-cyan); background: #17304d; color: #fff; }
+.theme-toggle svg { width: 19px; height: 19px; stroke-width: 2.2; }
+
+/* Light mode keeps the same PNP-ITMS identity with a brighter command-center surface. */
+.proposal-mission[data-theme="light"] { --mission-bg: #eef3f8; --mission-panel: #ffffff; --mission-panel-raised: #f7fbff; --mission-line: #cbd8e6; --mission-ink: #17304d; --mission-muted: #53677f; --mission-cyan: #087c91; --mission-amber: #8a5100; }
+.proposal-mission[data-theme="light"] body { background: var(--mission-bg); color: var(--mission-ink); }
+.proposal-mission[data-theme="light"] .header { background: #fff; border-bottom-color: #d7a62f; }
+.proposal-mission[data-theme="light"] .brand { color: #17304d; }
+.proposal-mission[data-theme="light"] .brand b { color: #17304d; }
+.proposal-mission[data-theme="light"] .brand small { color: #087c91; }
+.proposal-mission[data-theme="light"] .sidebar { background: #f8fbff; border-right-color: var(--mission-line); }
+.proposal-mission[data-theme="light"] .sidebar button, .proposal-mission[data-theme="light"] .sidebar a { color: #53677f; }
+.proposal-mission[data-theme="light"] .sidebar button:hover, .proposal-mission[data-theme="light"] .sidebar a:hover { color: #17304d; background: #e5f2f8; border-color: #b5d5e0; }
+.proposal-mission[data-theme="light"] .sidebar [aria-current="page"] { color: #17304d; background: #e5f2f8; border-color: #9bc5d3; }
+.proposal-mission[data-theme="light"] .top h1, .proposal-mission[data-theme="light"] .metric b, .proposal-mission[data-theme="light"] .panel h2, .proposal-mission[data-theme="light"] .card h2, .proposal-mission[data-theme="light"] .rank h2 { color: #17304d; }
+.proposal-mission[data-theme="light"] .top p:last-child, .proposal-mission[data-theme="light"] .card p, .proposal-mission[data-theme="light"] .metric span, .proposal-mission[data-theme="light"] .criterion small { color: #53677f; }
+.proposal-mission[data-theme="light"] .theme-toggle { border-color: #a8bfd2; background: #fff; color: #17304d; }
+.proposal-mission[data-theme="light"] .theme-toggle:hover { border-color: #087c91; background: #e5f2f8; }
+.proposal-mission[data-theme="light"] .status { border-color: #9bc5d3; background: #e5f2f8; color: #087c91; }
+.proposal-mission[data-theme="light"] .field input, .proposal-mission[data-theme="light"] .field select, .proposal-mission[data-theme="light"] .row input, .proposal-mission[data-theme="light"] .criterion input { border-color: #aebfd3; background: #fff; color: #17304d; }
+.proposal-mission[data-theme="light"] .score th { background: #e5f2f8; color: #17304d; }
+.proposal-mission[data-theme="light"] .score tbody td { border-color: #d5e0eb; }
+.proposal-mission[data-theme="light"] .score tbody tr:hover td { background: #f1f8fc; }
+.proposal-mission[data-theme="light"] .modal-bg { background: #17304d73; }
+.proposal-mission[data-theme="light"] .modal { background: #fff; color: #17304d; }
+.proposal-mission[data-theme="light"] .modal h2 { color: #17304d; }
+.proposal-mission[data-theme="light"] .stage { background: var(--mission-bg); color: #17304d; }
+.proposal-mission[data-theme="light"] .stage h1, .proposal-mission[data-theme="light"] .stage h2, .proposal-mission[data-theme="light"] .stage h3 { color: #17304d; }
 
 @media (max-width: 1120px) {
   .proposal-mission .app-shell { grid-template-columns: 1fr; }

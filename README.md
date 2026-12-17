@@ -14,6 +14,7 @@ A browser-based event judging and score management system for PNP ITMS events. T
 - Team ordering tools for controlling the scoring sequence
 - Firebase Realtime Database synchronization for multi-user event operations
 - Responsive interface with PNP ITMS branding and event-focused visual styling
+- Persistent light/dark mode toggle with PNP-ITMS navy, gold, and cyan visual tokens
 
 ## How the system works
 
